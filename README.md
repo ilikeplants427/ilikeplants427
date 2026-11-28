@@ -12,6 +12,6 @@ Economist and data analyst interested in **pricing, revenue management and optim
 | --- | --- |
 | [PrEP and Moral Hazard](https://github.com/ilikeplants427/prep-moralhazard-study) | R econometrics: replicating a published difference-in-differences study with CDC and AIDSVu panel data |
 | [Mobile App Data Analysis](https://github.com/ilikeplants427/sas-mobile-app-analysis) | SAS: cleaning 2.4M app sessions, inferring home ZIP codes, profiling Amazon shoppers |
-| [Olist Late Delivery Prediction](https://github.com/ilikeplants427/olist-late-delivery) | Python and SQL: logistic regression vs. random forest for an early-warning alert |
+
 
 [LinkedIn](https://www.linkedin.com/in/samanthamorrow1)
