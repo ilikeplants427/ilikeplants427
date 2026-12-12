@@ -2,7 +2,7 @@
 
 Economist and data analyst interested in **pricing, revenue management and optimization**. I have an MS in Economics with a concentration in Business Analytics from the University of Texas at San Antonio, and a background in healthcare finance and accounting.
 
-- **Tools:** R, SAS, Python, SQL, Excel
+- **Tools:** R, Stata, SAS, Python, SQL, Excel
 - **Methods:** econometrics (panel data, fixed effects, difference-in-differences), predictive modeling, optimization
 - **Certifications:** SAS 9.4 Programming Fundamentals (A00-215)
 - **Looking for:** remote, US-based pricing or revenue analyst roles
